@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: packageName,
-            url: "https://github.com/powersync-ja/powersync-sqlite-core/releases/download/v0.5.4/powersync-sqlite-core.xcframework.zip",
-            checksum: "2d9664c7e7eb4fd24d3edaeb69c5149bd1b4d7c6832389848ac769cdeaaea70e"
+            url: "https://github.com/powersync-ja/powersync-sqlite-core/releases/download/v0.5.5/powersync-sqlite-core.xcframework.zip",
+            checksum: "8b23b135ba850ae9e2668f86a556462c110ea15796d6ff77a843e708c967e76b"
         )
     ]
 )
